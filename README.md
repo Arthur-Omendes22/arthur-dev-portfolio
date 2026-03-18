@@ -30,4 +30,4 @@ arthur-dev-portfolio/
 
 ---
 
-Feito com ☕ por Arthur
+Feito com ☕ por Arthur Mendes.
