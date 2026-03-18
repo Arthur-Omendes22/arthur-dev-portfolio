@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="#0d1117"/>
+
+  <!-- Border -->
+  <rect x="0.5" y="0.5" width="31" height="31" rx="5.5" fill="none" stroke="#1e2d3d" stroke-width="1"/>
+
+  <!-- Accent top bar -->
+  <rect x="0" y="0" width="32" height="2" rx="2" fill="#00e5ff"/>
+
+  <!-- AR text -->
+  <text x="16" y="22" font-family="sans-serif" font-weight="800" font-size="14" fill="#ffffff" text-anchor="middle" letter-spacing="1">AR</text>
+
+  <!-- Orange dot accent -->
+  <circle cx="27" cy="6" r="2.5" fill="#ff6b35"/>
+</svg>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arthur.Dev · Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Open Graph (preview em redes sociais) -->
+  <meta property="og:title" content="Arthur.Dev · Portfolio">
+  <meta property="og:description" content="Freelance Web Developer &amp; Designer — São Paulo, Brasil">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arthur.Dev · Portfolio">
+  <meta name="twitter:image" content="assets/img/og-image.svg">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="dot-group">
+        <div class="dot red"></div>
+        <div class="dot yellow"></div>
+        <div class="dot green"></div>
+      </div>
+      <span class="topbar-logo">AR<span>.</span>DEV</span>
+    </div>
+    <nav class="topbar-nav">
+      <a href="#sobre">sobre</a>
+      <a href="#projetos">projetos</a>
+      <a href="#skills">skills</a>
+      <a href="#contato">contato</a>
+    </nav>
+  </header>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <span class="ticker-item">Desenvolvendo soluções web</span>
+      <span class="ticker-item">Freelance Developer &amp; Designer</span>
+      <span class="ticker-item">HTML · CSS · JavaScript</span>
+      <span class="ticker-item">React · Node.js</span>
+      <span class="ticker-item">Open to new projects</span>
+      <span class="ticker-item">Desenvolvendo soluções web</span>
+      <span class="ticker-item">Web Developer &amp; Designer</span>
+      <span class="ticker-item">HTML · CSS · JavaScript</span>
+      <span class="ticker-item">React · Node.js</span>
+      <span class="ticker-item">Open to new projects</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="sobre">
+    <div class="hero-left">
+      <img src="assets/img/avatar.svg" alt="Arthur Dev" width="80" height="80" style="border-radius:50%;margin-bottom:20px;" class="fade-in">
+      <p class="hero-tag fade-in delay-1">Portfólio · 2025</p>
+      <h1 class="hero-name fade-in delay-2">Arthur Mendes.<br/>Dev</h1>
+      <p class="hero-role fade-in delay-2">// Web Developer & Designer</p>
+      <p class="hero-desc fade-in delay-3">
+        Olá! Sou desenvolvedor web apaixonado por criar interfaces bonitas e funcionais.
+        Transformo ideias em experiências digitais com atenção aos detalhes e boas práticas de código.
+      </p>
+      <div class="hero-btns fade-in delay-4">
+        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+        <a href="#contato" class="btn btn-outline">Fale Comigo</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="terminal fade-in delay-2">
+        <div class="terminal-header">
+          <div class="dot-group">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+          </div>
+          <span class="terminal-title">arthur@portfolio:~$</span>
+        </div>
+        <div class="terminal-body">
+          <div><span class="t-prompt">$ </span><span class="t-cmd">whoami</span></div>
+          <div class="t-out">Arthur Mendes — Web Developer &amp; Designer</div>
+          <br/>
+          <div><span class="t-prompt">$ </span><span class="t-cmd">cat skills.json</span></div>
+          <div>{</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"frontend"</span>: <span class="t-val">["HTML", "CSS", "JS", "React"]</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"backend"</span>: <span class="t-val">["Python", "Java"]</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"tools"</span>: <span class="t-val">["Git", "VS Code",]</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-val">"disponível para projetos"</span></div>
+          <div>}</div>
+          <br/>
+          <div><span class="t-prompt">$ </span><span class="t-cmd">./start_project.ar</span><span class="t-cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEEK FEED -->
+  <section class="section" id="feed">
+    <div class="section-header">
+      <span class="section-label">//</span>
+      <h2 class="section-title">Geek Feed</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="news-grid">
+      <div class="news-card featured">
+        <div class="news-card-tag"><span class="news-badge">DESTAQUE</span>Web Dev</div>
+        <div class="news-card-title">A web evoluiu — e eu junto com ela</div>
+        <div class="news-card-desc">
+          De HTML estático a componentes reativos, frameworks modernos e design systems: acompanhar a evolução da web é o que me mantém motivado. Cada projeto é uma chance de aprender algo novo.
+        </div>
+        <div class="news-card-date">Mar 2026 · 3 min de leitura</div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-tag">Open Source</div>
+        <div class="news-card-title">Por que contribuo para projetos open source</div>
+        <div class="news-card-desc">Código aberto é colaboração. Aprender lendo código de outros devs é uma das melhores formas de crescer.</div>
+        <div class="news-card-date">Fev 2026</div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-tag">UI Design</div>
+        <div class="news-card-title">Dark mode não é só estética — é UX</div>
+        <div class="news-card-desc">Acessibilidade, conforto visual e identidade de marca: entenda por que o tema escuro virou padrão.</div>
+        <div class="news-card-date">Jan 2026</div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-tag">JavaScript</div>
+        <div class="news-card-title">O ecossistema JS em 2026</div>
+        <div class="news-card-desc">React ainda domina, mas Svelte, Astro e Qwik ganham espaço. Como escolher a ferramenta certa?</div>
+        <div class="news-card-date">Jan 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-header">
+      <span class="section-label">//</span>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <span class="skill-icon">🌐</span>
+        <span class="skill-name">HTML / CSS</span>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--w:92%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-icon">⚡</span>
+        <span class="skill-name">JavaScript</span>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--w:80%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-icon">⚛️</span>
+        <span class="skill-name">React</span>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--w:70%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-icon">🔧</span>
+        <span class="skill-name">Git / GitHub</span>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--w:78%"></div></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-icon">📱</span>
+        <span class="skill-name">Responsive Design</span>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--w:90%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section" id="projetos">
+    <div class="section-header">
+      <span class="section-label">//</span>
+      <h2 class="section-title">Projetos</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-list">
+      <a href="#" class="project-row">
+        <span class="project-num">01</span>
+        <div class="project-info">
+          <div class="project-name">Portfolio Pessoal v1</div>
+          <div class="project-desc">Este site! Portfólio com estética terminal/geek construído com HTML, CSS e JS puro</div>
+        </div>
+        <div class="project-tags">
+          <span class="tag accent">Em andamento</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="section-header">
+      <span class="section-label">//</span>
+      <h2 class="section-title">Contato</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <a href="https://github.com/arthur" target="_blank" class="contact-item">
+        <span class="contact-icon">🐙</span>
+        <div>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">https://github.com/Arthur-Omendes22</span>
+        </div>
+      </a>
+      <a href="mailto:contato@arthur.dev" class="contact-item">
+        <span class="contact-icon">✉️</span>
+        <div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">arthuromc2@gmail.com</span>
+        </div>
+      <a href="#" class="contact-item">
+        <span class="contact-icon">📍</span>
+        <div>
+          <span class="contact-label">Localização</span>
+          <span class="contact-value">São Paulo, Brasil</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Arthur Mendes · Feito com ☕ e muito CSS</span>
+    <span>AR<span style="color:var(--accent2)">.</span>DEV · v1.0.0</span>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

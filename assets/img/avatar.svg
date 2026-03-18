@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="100" cy="100" r="100" fill="#0d1117"/>
+
+  <!-- Grid pattern -->
+  <g clip-path="url(#circle-clip)" opacity="0.25">
+    <line x1="0"   y1="25"  x2="200" y2="25"  stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="50"  x2="200" y2="50"  stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="75"  x2="200" y2="75"  stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="100" x2="200" y2="100" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="125" x2="200" y2="125" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="150" x2="200" y2="150" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="0"   y1="175" x2="200" y2="175" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="25"  y1="0"   x2="25"  y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="50"  y1="0"   x2="50"  y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="75"  y1="0"   x2="75"  y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="100" y1="0"   x2="100" y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="125" y1="0"   x2="125" y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="150" y1="0"   x2="150" y2="200" stroke="#1e2d3d" stroke-width="1"/>
+    <line x1="175" y1="0"   x2="175" y2="200" stroke="#1e2d3d" stroke-width="1"/>
+  </g>
+
+  <!-- Terminal window frame -->
+  <rect x="28" y="48" width="144" height="104" rx="6" fill="#080c10" stroke="#1e2d3d" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <rect x="28" y="48" width="144" height="22" rx="6" fill="#0d1117"/>
+  <rect x="28" y="58" width="144" height="12" fill="#0d1117"/>
+
+  <!-- Window dots -->
+  <circle cx="42" cy="59" r="4" fill="#ff5f57"/>
+  <circle cx="55" cy="59" r="4" fill="#febc2e"/>
+  <circle cx="68" cy="59" r="4" fill="#28c840"/>
+
+  <!-- Terminal title -->
+  <text x="100" y="63" text-anchor="middle" font-family="monospace" font-size="8" fill="#586069">ar.dev</text>
+
+  <!-- Prompt line 1 -->
+  <text x="38" y="90" font-family="monospace" font-size="9" fill="#39d353">$</text>
+  <text x="48" y="90" font-family="monospace" font-size="9" fill="#ffffff">whoami</text>
+
+  <!-- Output -->
+  <text x="38" y="103" font-family="monospace" font-size="8.5" fill="#586069">arthur.dev</text>
+
+  <!-- Prompt line 2 -->
+  <text x="38" y="118" font-family="monospace" font-size="9" fill="#39d353">$</text>
+  <text x="48" y="118" font-family="monospace" font-size="9" fill="#ffffff">status</text>
+
+  <!-- Output 2 -->
+  <text x="38" y="131" font-family="monospace" font-size="8" fill="#00e5ff">disponivel</text>
+
+  <!-- Blinking cursor -->
+  <rect x="38" y="140" width="7" height="10" fill="#00e5ff" opacity="0.9"/>
+
+  <!-- Bottom glow line -->
+  <line x1="28" y1="152" x2="172" y2="152" stroke="#00e5ff" stroke-width="1" opacity="0.4"/>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="97" fill="none" stroke="#1e2d3d" stroke-width="2"/>
+  <circle cx="100" cy="100" r="97" fill="none" stroke="#00e5ff" stroke-width="1" stroke-dasharray="8 6" opacity="0.3"/>
+</svg>
